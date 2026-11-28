@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=800&height=50&lines=Angular+%2B+.NET+Developer+⚡;Building+Modern+Web+Applications+🚀;Crafting+Scalable+Backend+Systems+⚙️;Always+Learning+%7C+Always+Building+💻" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=800&height=50&lines=Angular+%2B+.NET+Developer+⚡;Building+Modern+Web+Applications+;Crafting+Scalable+Backend+Systems+⚙️;Always+Learning+%7C+Always+Building+💻" alt="Typing SVG" />
 </p>
 
 <p align="center">
