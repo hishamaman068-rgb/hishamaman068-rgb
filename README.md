@@ -131,7 +131,7 @@ A healthcare-focused application designed to improve access to medical services 
 
 <img src="https://img.shields.io/badge/GAMING-E--COMMERCE-8B5CF6?style=for-the-badge" />
 
-<p><b>Gaming CD E-Commerce Platform</b></p>
+<p><b>Gaming CD'S E-Commerce Platform</b></p>
 
 <p>
 A modern gaming-inspired shopping application with product discovery and purchasing functionality.
